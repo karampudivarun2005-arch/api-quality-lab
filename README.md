@@ -1,5 +1,7 @@
 # API Quality Lab
 
+[![API contract tests](https://github.com/karampudivarun2005-arch/api-quality-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/karampudivarun2005-arch/api-quality-lab/actions/workflows/ci.yml)
+
 A small REST API and a repeatable, automated QA suite for a task tracker. It demonstrates end-to-end HTTP testing, CRUD verification, negative and boundary testing, API contract checks, isolated test data, and continuous integration.
 
 **Verified locally:** 23 tests passed on Python 3.12.16. The built-in `unittest` runner requires no third-party dependencies; the same test cases are discoverable by pytest.
@@ -107,6 +109,6 @@ requirements-dev.txt         optional pytest dependency
 
 - The sample API stores records in memory and resets on restart. No external database, credentials or paid services are needed.
 - This is a learning/demo API, not production infrastructure. Authentication, authorization, durable storage, load testing, rate limits, and deployment hardening are outside the tested scope.
-- GitHub Actions is configured to run the dependency-free test suite against Python 3.10 and 3.12. CI itself must run after repository publication; no remote CI run has been verified.
+- GitHub Actions is configured to run the dependency-free test suite against Python 3.10 and 3.12. The first published [GitHub Actions run](https://github.com/karampudivarun2005-arch/api-quality-lab/actions/runs/51735185853) completed successfully.
 - Development assistance: this portfolio starter was created with AI assistance. Review and run the implementation locally before presenting it in an interview. The test results describe the code, not the owner's personal employment experience.
 
