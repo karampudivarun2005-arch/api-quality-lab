@@ -1,0 +1,2 @@
+# Optional; standard-library unittest works without installing anything.
+pytest>=8,<10
